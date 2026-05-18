@@ -11,6 +11,15 @@ for (int i= 0; i<5; i++)
   }
 
     calcularPromedio (notass,tamaño);
-
-
+printf(" el promedio es : %.2f",calcularPromedio(notass,tamaño));
+}
+float calcularPromedio (float *vector , int tamaño)
+{
+float suma ,promedio=0;
+for (int i=0; i< tamaño;i++)
+{
+    suma=suma +vector [i];
+}
+promedio = suma /tamaño;
+return promedio ;
 }
